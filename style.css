@@ -1037,3 +1037,40 @@ a:focus-visible {
         grid-template-rows: 220px 160px;
     }
 }
+/* Center the single memory photo and show the full image */
+
+.photo-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 40px auto;
+}
+
+.photo-card.photo-tall {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+    height: auto;
+    aspect-ratio: auto;
+    text-align: center;
+}
+
+.photo-card.photo-tall img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 18px;
+}
+
+.photo-card figcaption {
+    text-align: center;
+    justify-content: center;
+}
+
+.photo-hint {
+    text-align: center;
+}

@@ -55,9 +55,28 @@
         <p class="eyebrow">Little moments, big feelings</p>
         <h2>Our memory <em>corner</em></h2>
       </div>
+      
       <div class="photo-grid">
-        <figure class="photo-card photo-tall reveal"><img src="photo1.jpeg" alt="A favourite memory of us" /><figcaption><span>01</span> A moment to keep</figcaption></figure>
+        <figure class="photo-card photo-tall reveal">
+      
+          <img src="photo1.jpeg" alt="A favourite memory of us" />
+      
+          <button class="ascii-button" id="asciiToggle" type="button">
+            View as ASCII Art ♡
+          </button>
+      
+          <div class="ascii-container" id="asciiContainer" hidden>
+            <p class="ascii-heading">A MEMORY, WRITTEN IN LIGHT ♡</p>
+            <pre id="asciiPhoto" aria-label="Black and white ASCII version of our photograph"></pre>
+          </div>
+      
+          <figcaption>
+            <span>01</span> A moment to keep
+          </figcaption>
+      
+        </figure>
       </div>
+
     </section>
 
     <section class="section promises-section">

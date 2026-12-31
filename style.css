@@ -1074,3 +1074,82 @@ a:focus-visible {
 .photo-hint {
     text-align: center;
 }
+
+/* ASCII PHOTO EFFECT */
+
+.ascii-button {
+  display: block;
+  margin: 18px auto;
+  padding: 12px 24px;
+  border: 1px solid rgba(220, 190, 255, 0.4);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ascii-button:hover {
+  background: rgba(220, 190, 255, 0.18);
+  transform: translateY(-2px);
+}
+
+.ascii-container {
+  width: 100%;
+  margin: 20px auto;
+  padding: 16px 8px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+  box-sizing: border-box;
+  animation: asciiAppear 0.7s ease;
+}
+
+.ascii-heading {
+  color: #aaa;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+#asciiPhoto {
+  color: #fff;
+  background: #000;
+  font-family: 'Courier New', monospace;
+  font-size: 4.5px;
+  line-height: 1.05;
+  font-weight: bold;
+  white-space: pre;
+  text-align: center;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0;
+  letter-spacing: 0;
+  scrollbar-width: thin;
+}
+
+@keyframes asciiAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  #asciiPhoto {
+    font-size: 3.5px;
+  }
+
+  .ascii-container {
+    padding: 12px 4px;
+  }
+}
+

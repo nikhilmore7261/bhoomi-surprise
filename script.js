@@ -79,3 +79,135 @@ document.querySelectorAll(".photo-card img").forEach((img) => {
     img.parentElement.insertBefore(placeholder, img.nextSibling);
   }, { once: true });
 });
+
+/* REAL PHOTO TO BLACK & WHITE ASCII ART */
+
+const asciiToggle = document.getElementById("asciiToggle");
+const asciiContainer = document.getElementById("asciiContainer");
+const asciiPhoto = document.getElementById("asciiPhoto");
+const originalPhoto = document.querySelector(
+  '.photo-card img[src="photo1.jpeg"]'
+);
+
+let asciiGenerated = false;
+let asciiAnimation = null;
+
+asciiToggle.addEventListener("click", async function () {
+
+  if (!asciiContainer.hidden) {
+    asciiContainer.hidden = true;
+    asciiToggle.textContent = "View as ASCII Art ♡";
+
+    if (asciiAnimation) {
+      clearInterval(asciiAnimation);
+    }
+    return;
+  }
+
+  asciiContainer.hidden = false;
+  asciiToggle.textContent = "Hide ASCII Art ♡";
+
+  if (!asciiGenerated) {
+    await generateAsciiPhoto();
+  }
+});
+
+async function generateAsciiPhoto() {
+
+  if (!originalPhoto.complete || !originalPhoto.naturalWidth) {
+    await new Promise((resolve, reject) => {
+      originalPhoto.addEventListener("load", resolve, { once: true });
+      originalPhoto.addEventListener("error", reject, { once: true });
+    });
+  }
+
+  const canvas = document.createElement("canvas");
+  const ctx = canvas.getContext("2d", {
+    willReadFrequently: true
+  });
+
+  const isMobile = window.innerWidth <= 600;
+
+  // More columns = more image detail
+  const columns = isMobile ? 85 : 160;
+
+  const aspectRatio =
+    originalPhoto.naturalHeight / originalPhoto.naturalWidth;
+
+  const rows = Math.floor(columns * aspectRatio * 0.5);
+
+  canvas.width = columns;
+  canvas.height = rows;
+
+  ctx.drawImage(
+    originalPhoto,
+    0,
+    0,
+    columns,
+    rows
+  );
+
+  const imageData = ctx.getImageData(
+    0,
+    0,
+    columns,
+    rows
+  );
+
+  const pixels = imageData.data;
+
+  // Dark to bright character gradient
+  const characters = " .:-=+*#%@";
+
+  const lines = [];
+
+  for (let y = 0; y < rows; y++) {
+
+    let line = "";
+
+    for (let x = 0; x < columns; x++) {
+
+      const index = (y * columns + x) * 4;
+
+      const red = pixels[index];
+      const green = pixels[index + 1];
+      const blue = pixels[index + 2];
+
+      // Convert original pixels to grayscale
+      const brightness =
+        0.299 * red +
+        0.587 * green +
+        0.114 * blue;
+
+      const characterIndex = Math.floor(
+        (brightness / 255) * (characters.length - 1)
+      );
+
+      line += characters[characterIndex];
+    }
+
+    lines.push(line);
+  }
+
+  // Animate the image row by row
+  asciiPhoto.textContent = "";
+
+  let currentRow = 0;
+
+  asciiAnimation = setInterval(() => {
+
+    const nextRows = 3;
+
+    asciiPhoto.textContent +=
+      lines.slice(currentRow, currentRow + nextRows).join("\n") + "\n";
+
+    currentRow += nextRows;
+
+    if (currentRow >= rows) {
+      clearInterval(asciiAnimation);
+      asciiAnimation = null;
+      asciiGenerated = true;
+    }
+
+  }, 15);
+}

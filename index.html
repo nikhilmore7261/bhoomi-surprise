@@ -1,107 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#170d24">
-  <meta name="description" content="A little New Year love story for Bhoomi, from Sweetu's favourite person.">
-  <title>For Bhoomi ❤️ | 2027</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160d2b" />
+  <meta name="description" content="A little New Year surprise made with love for Bhoomi — Sweetu." />
+  <title>For Bhoomi, My Sweetu ✨</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <canvas id="stars" aria-hidden="true"></canvas>
-  <div class="grain" aria-hidden="true"></div>
+  <div class="sky" aria-hidden="true"><div class="stars"></div><div class="glow glow-one"></div><div class="glow glow-two"></div></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Back to top">B <span>♡</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#memories">Memories</a><a href="#letter">My letter</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Play music">
+      <span class="music-dot"></span><span id="musicLabel">Our song</span>
+    </button>
+  </header>
 
   <main>
     <section class="hero section" id="home">
-      <div class="topline"><span class="tiny-heart">♥</span> A LITTLE SOMETHING FOR YOU <span class="tiny-heart">♥</span></div>
-      <div class="hero-orbit" aria-hidden="true"><span class="orbit-heart">♡</span></div>
-      <p class="eyebrow reveal">To my favourite person</p>
-      <h1 class="hero-title reveal">Happy New Year,<br><em>Bhoomi</em><span class="hero-heart">♥</span></h1>
-      <p class="nickname reveal">my Sweetu, my favourite hello ✨</p>
-      <p class="hero-copy reveal">One more year, a thousand new memories,<br>and one person I want beside me through it all.</p>
-      <a class="scroll-cue reveal" href="#story"><span>OUR LITTLE STORY</span><b>↓</b></a>
-      <div class="year-stamp" aria-hidden="true">20<br><strong>27</strong></div>
+      <p class="eyebrow reveal">A little something, made just for you</p>
+      <div class="hero-orbit" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span></div>
+      <h1 class="reveal">Happy New Year,<br><em>Bhoomi</em></h1>
+      <p class="nickname reveal">my Sweetu <span>♡</span></p>
+      <p class="hero-copy reveal">If I could choose one beautiful thing to carry into every new year,<br class="desktop-only"> it would be the moments I get to share with you.</p>
+      <a class="primary-button reveal" href="#story">Open our little story <span>↓</span></a>
+      <p class="scroll-note">SCROLL A LITTLE, SWEETU</p>
     </section>
 
     <section class="section story-section" id="story">
       <div class="section-heading reveal">
-        <span class="eyebrow">Chapter one · how it began</span>
-        <h2>Some of the best stories<br><em>start unexpectedly.</em></h2>
-        <p>Ours didn't begin with a grand plan. It began with two people, a friendship, and a connection that became something beautiful.</p>
+        <p class="eyebrow">A story I never want to end</p>
+        <h2>From a hello to <em>my favourite person</em></h2>
+        <p>Some of the best things in life begin without a plan.</p>
       </div>
       <div class="timeline">
-        <article class="timeline-card reveal">
-          <span class="timeline-number">01</span><div class="timeline-icon">☁</div>
-          <div><span class="card-kicker">THE BEGINNING</span><h3>Two strangers</h3><p>Somehow, our paths crossed. Neither of us knew how special that little beginning would become.</p></div>
-        </article>
-        <article class="timeline-card reveal">
-          <span class="timeline-number">02</span><div class="timeline-icon">✿</div>
-          <div><span class="card-kicker">THE FRIENDSHIP</span><h3>Friends first</h3><p>Conversations, laughter, comfort and little moments. A friendship that slowly found a special place in our hearts.</p></div>
-        </article>
-        <article class="timeline-card reveal">
-          <span class="timeline-number">03</span><div class="timeline-icon">♡</div>
-          <div><span class="card-kicker">THE BEAUTIFUL TURN</span><h3>Something more</h3><p>And then, friendship became love. Today, I'm grateful that I get to call you my person.</p></div>
-        </article>
-        <article class="timeline-card final-card reveal">
-          <span class="timeline-number">04</span><div class="timeline-icon">✧</div>
-          <div><span class="card-kicker">THE NEXT CHAPTER</span><h3>Still choosing us</h3><p>A new year is waiting. I hope it brings us closer, makes us stronger, and gives us even more reasons to smile together.</p></div>
-        </article>
+        <article class="timeline-card reveal"><span class="timeline-number">01</span><div class="timeline-icon">✧</div><p class="eyebrow">The beginning</p><h3>Strangers</h3><p>Two people, one unexpected hello, and a story neither of us knew was beginning.</p></article>
+        <article class="timeline-card reveal"><span class="timeline-number">02</span><div class="timeline-icon">☾</div><p class="eyebrow">The comfort</p><h3>Friends</h3><p>Conversations became familiar, smiles became easier, and you became someone special.</p></article>
+        <article class="timeline-card reveal"><span class="timeline-number">03</span><div class="timeline-icon">♡</div><p class="eyebrow">The feeling</p><h3>Partners</h3><p>Somewhere along the way, friendship turned into something I want to cherish every day.</p></article>
+        <article class="timeline-card future-card reveal"><span class="timeline-number">04</span><div class="timeline-icon">∞</div><p class="eyebrow">The next chapter</p><h3>Together</h3><p>More little moments, more laughter, more learning, and hopefully a lifetime of choosing each other.</p></article>
       </div>
     </section>
 
-    <section class="quote-section section">
-      <div class="quote-mark reveal">“</div>
-      <blockquote class="reveal">From strangers to friends,<br>from friends to partners,<br><em>and hopefully together forever.</em></blockquote>
-      <p class="quote-sign reveal">— Always cheering for us, Sweetu ♥</p>
+    <section class="section memories-section" id="memories">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Little moments, big feelings</p>
+        <h2>Our memory <em>corner</em></h2>
+        <p>Replace these frames with your favourite photos together.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card photo-tall reveal"><img src="photo1.jpg" alt="A favourite memory of us" /><figcaption><span>01</span> A moment to keep</figcaption></figure>
+        <figure class="photo-card reveal"><img src="photo2.jpg" alt="A happy memory of us" /><figcaption><span>02</span> Your smile, my favourite</figcaption></figure>
+        <figure class="photo-card reveal"><img src="photo3.jpg" alt="Another favourite memory of us" /><figcaption><span>03</span> More memories to come</figcaption></figure>
+      </div>
+      <p class="photo-hint">Your photos stay in this website folder when you upload them with these exact filenames.</p>
     </section>
 
-    <section class="letter-section section" id="letter">
-      <div class="letter-wrap reveal">
-        <div class="letter-top"><span>✦ A NOTE FOR YOU ✦</span><span>31 · 12 · 2026</span></div>
-        <div class="letter-content">
-          <p class="letter-dear">My dearest Bhoomi,</p>
-          <p>As this year comes to an end, I just want you to know how grateful I am that our paths crossed. What started as a friendship became one of the most beautiful parts of my life.</p>
-          <p>Thank you for your love, your care, your laughter, and for being you. I may not have all the perfect words, but I hope I always make you feel as valued, respected and loved as you make me feel.</p>
-          <p>For 2027, I don't wish for a perfect year. I wish for a real one—with shared smiles, silly conversations, new adventures, support on difficult days, and countless little memories that belong only to us.</p>
-          <p class="letter-last">Whatever this new year brings, I hope we keep choosing each other, growing together, and protecting the friendship at the heart of our love.</p>
-          <p class="signature">Yours, with all my heart <span>♥</span></p>
-        </div>
+    <section class="section promises-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A few things I hope to give you</p>
+        <h2>My little promises for <em>2027</em></h2>
+      </div>
+      <div class="promise-list">
+        <div class="promise reveal"><span>♡</span> To keep finding reasons to make you smile.</div>
+        <div class="promise reveal"><span>♡</span> To listen, understand, and be there when you need me.</div>
+        <div class="promise reveal"><span>♡</span> To celebrate your wins as happily as my own.</div>
+        <div class="promise reveal"><span>♡</span> To keep choosing us, even on ordinary days.</div>
       </div>
     </section>
 
-    <section class="surprise-section section" id="surprise">
-      <div class="surprise-glow"></div>
-      <span class="eyebrow reveal">One last little thing</span>
-      <h2 class="reveal">I saved a <em>surprise</em><br>just for you.</h2>
-      <p class="reveal">Because you deserve more than an ordinary New Year wish.</p>
-      <button class="surprise-button reveal" id="surpriseBtn" type="button"><span>Open your surprise</span><b>♡</b></button>
-      <div class="surprise-message" id="surpriseMessage" aria-live="polite" hidden>
-        <div class="big-heart">♥</div>
-        <p class="surprise-kicker">MY NEW YEAR WISH</p>
-        <h3>Bhoomi, my Sweetu…</h3>
-        <p>May 2027 be gentle with your heart, generous with your dreams, and full of reasons to smile. I'll be cheering for you, celebrating your wins, and standing beside you through the tough days.</p>
-        <p class="forever-line">Here's to our next chapter. <span>Us. Always. 🧿</span></p>
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A note from my heart</p>
+        <h2>For you, <em>Sweetu</em></h2>
+        <p>There's something waiting inside this little envelope.</p>
       </div>
+      <button class="envelope reveal" id="openLetter" type="button" aria-expanded="false" aria-controls="letterContent">
+        <span class="envelope-heart">♡</span><span class="envelope-label">Tap to open your letter</span>
+      </button>
+      <article class="letter-content" id="letterContent" hidden>
+        <p class="letter-greeting">My dearest Sweetu,</p>
+        <p>When I look back, one of the loveliest parts of my journey is how we went from strangers to friends, and from friends to partners. I didn't know that a simple beginning could become someone I would want beside me for so many tomorrows.</p>
+        <p>Thank you for your care, your trust, your smiles, and for making ordinary days feel a little more special. I may not always find the perfect words, but I hope my actions keep reminding you how much you mean to me.</p>
+        <p>Here's to a new year filled with patience, laughter, little adventures, and memories we haven't made yet.</p>
+        <p class="letter-signoff">From your person,<br><em>with all my love ♡</em></p>
+      </article>
     </section>
 
-    <footer class="footer">
-      <div class="footer-heart">♥</div>
-      <p>Made with love, especially for <strong>Bhoomi</strong>.</p>
-      <span>HAPPY 2027 · OUR STORY CONTINUES ✨</span>
-    </footer>
+    <section class="section gift-section" id="gift">
+      <div class="gift-sparkle" aria-hidden="true">✦　✧　♡　✧　✦</div>
+      <p class="eyebrow reveal">One last little surprise</p>
+      <h2 class="reveal">I saved something <em>for you</em></h2>
+      <p class="gift-intro reveal">A tiny gift, carrying a very big feeling.</p>
+      <button class="gift-box reveal" id="openGift" type="button" aria-label="Open your New Year gift">
+        <span class="gift-lid"></span><span class="gift-bow">♡</span><span class="gift-ribbon"></span><span class="gift-base"></span>
+      </button>
+      <p class="gift-instruction reveal" id="giftInstruction">Tap the gift to open it, Sweetu.</p>
+      <div class="gift-message" id="giftMessage" hidden>
+        <p class="eyebrow">My wish for us</p>
+        <h3>My favourite part of 2026 was finding you.</h3>
+        <p>And my biggest wish for 2027 is simple: more days with you, more reasons to smile, and a beautiful story that we keep writing together.</p>
+        <strong>From strangers to friends, from friends to partners, and hopefully together forever. ♡</strong>
+      </div>
+    </section>
   </main>
 
-  <audio id="music" loop preload="none">
-    <!-- Add your own royalty-free audio file named music.mp3 in this folder if you want background music. -->
-    <source src="music.mp3" type="audio/mpeg">
-  </audio>
-  <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music" title="Play or pause music">♫ <span>Music</span></button>
+  <footer><span>Made with love, only for Bhoomi</span><span>2027 · Always a little more us ♡</span></footer>
+
+  <audio id="backgroundMusic" src="our-song.mp3" preload="none" loop></audio>
   <script src="script.js"></script>
 </body>
 </html>

@@ -5,17 +5,103 @@
    ========================================== */
 
 :root {
-    --bg: #190d1b;
-    --bg-light: #281329;
-    --pink: #ffafd2;
-    --pink-light: #ffe1ef;
-    --pink-dark: #d85d9c;
-    --lavender: #c9a4e8;
-    --white: #fff7fb;
-    --muted: #d9bfd0;
-    --glass: rgba(255, 190, 220, 0.08);
-    --border: rgba(255, 190, 220, 0.22);
-    --shadow: 0 18px 55px rgba(0, 0, 0, 0.3);
+    --bg: #160713;
+    --bg-light: #260d20;
+    --pink: #ff4f9a;
+    --pink-light: #ffc0dc;
+    --pink-dark: #c21865;
+    --lavender: #b879cf;
+    --white: #fff5fa;
+    --muted: #e0b2ca;
+    --glass: rgba(220, 40, 120, 0.12);
+    --border: rgba(255, 105, 180, 0.3);
+    --shadow: 0 18px 55px rgba(0, 0, 0, 0.45);
+}
+
+body {
+    background: #160713;
+    color: #fff5fa;
+}
+
+.sky {
+    background:
+        radial-gradient(ellipse at 50% 0%, #8f174f 0%, transparent 55%),
+        linear-gradient(180deg, #2b0b24, #160713 80%);
+}
+
+.glow-one {
+    background: #ff1685;
+    opacity: 0.28;
+}
+
+.glow-two {
+    background: #a832a8;
+    opacity: 0.25;
+}
+
+.story-section {
+    background: linear-gradient(180deg, #390e2b, #250c20);
+}
+
+.memories-section,
+.letter-section {
+    background: #20091b;
+}
+
+.promises-section {
+    background: linear-gradient(180deg, #390e2b, #210919);
+}
+
+.gift-section {
+    background:
+        radial-gradient(ellipse at 50% 60%, #a51b60aa, transparent 65%),
+        linear-gradient(180deg, #260b20, #160713);
+}
+
+.primary-button {
+    background: linear-gradient(110deg, #ffb0d2, #ed4b94, #c91b6a);
+    color: #3b0925;
+    box-shadow: 0 10px 38px #e82b8755;
+}
+
+.timeline-card,
+.promise,
+.letter-content,
+.gift-message {
+    border-color: rgba(255, 100, 170, 0.3);
+    background: linear-gradient(145deg, #b51e641f, #ffffff08);
+}
+
+.envelope {
+    background: linear-gradient(145deg, #f04b9c, #b51c69, #65103f);
+}
+
+.gift-base {
+    background: linear-gradient(110deg, #a80e58, #f04b9c, #c51c70);
+}
+
+.gift-lid {
+    background: linear-gradient(110deg, #ffb1d2, #e83c91);
+}
+
+.gift-ribbon {
+    background: #fff0f7;
+}
+
+.hero h1 em,
+.section-heading h2 em,
+.gift-section h2 em {
+    color: #ff75b5;
+}
+
+.eyebrow,
+.timeline-icon,
+.promise span {
+    color: #ff75b5;
+}
+
+.heart-particle {
+    color: #ff4f9a;
 }
 
 /* RESET */
